@@ -1,0 +1,145 @@
+/* ===========================================
+   ESTILO GERAL DA PÁGINA
+   =========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2; /* fundo claro, conforme solicitado */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ===========================================
+   CONTAINER PRINCIPAL (centraliza o conteúdo)
+   =========================================== */
+
+.container {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #666666;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* ===========================================
+   PAINEL DE INFORMAÇÕES (tentativas, pares, tempo)
+   =========================================== */
+
+.painel-info {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.info-item {
+    flex: 1;
+}
+
+.label {
+    font-weight: bold;
+    color: #444444;
+    display: block;
+    font-size: 12px;
+}
+
+/* ===========================================
+   TABULEIRO DO JOGO (grade 4x4)
+   =========================================== */
+
+.tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Cada carta do jogo */
+.carta {
+    background-color: #4a90e2;
+    border-radius: 6px;
+    aspect-ratio: 1 / 1; /* mantém a carta sempre quadrada */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Quando a carta está virada (mostrando o emoji) */
+.carta.virada {
+    background-color: #ffffff;
+    border: 2px solid #4a90e2;
+}
+
+/* Quando o par foi encontrado, a carta fica destacada em verde */
+.carta.encontrada {
+    background-color: #d4f4dd;
+    border: 2px solid #4caf50;
+    cursor: default;
+}
+
+/* ===========================================
+   BOTÃO DE REINICIAR
+   =========================================== */
+
+.botao-reiniciar {
+    background-color: #4a90e2;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.botao-reiniciar:hover {
+    background-color: #3b76c2;
+}
+
+/* ===========================================
+   MENSAGEM DE VITÓRIA
+   =========================================== */
+
+.mensagem-vitoria {
+    margin-top: 20px;
+    background-color: #d4f4dd;
+    border: 1px solid #4caf50;
+    border-radius: 6px;
+    padding: 15px;
+    color: #2e7d32;
+    font-size: 14px;
+}
+
+/* Classe usada para esconder elementos da tela */
+.escondido {
+    display: none;
+}

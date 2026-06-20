@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória - Emojis</title>
+
+    <!-- Importando o arquivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Container principal que centraliza tudo na página -->
+    <div class="container">
+
+        <h1>Jogo da Memória 🧠</h1>
+        <p class="subtitulo">Encontre todos os pares de emojis!</p>
+
+        <!-- Painel com as informações do jogo (tentativas, pares e tempo) -->
+        <div class="painel-info">
+            <div class="info-item">
+                <span class="label">Tentativas:</span>
+                <span id="tentativas">0</span>
+            </div>
+
+            <div class="info-item">
+                <span class="label">Pares encontrados:</span>
+                <span id="pares">0</span> / 8
+            </div>
+
+            <div class="info-item">
+                <span class="label">Tempo:</span>
+                <span id="tempo">00:00</span>
+            </div>
+        </div>
+
+        <!-- Tabuleiro do jogo, onde as cartas serão inseridas via JavaScript -->
+        <div id="tabuleiro" class="tabuleiro"></div>
+
+        <!-- Botão para reiniciar a partida -->
+        <button id="btnReiniciar" class="botao-reiniciar">Reiniciar Jogo</button>
+
+        <!-- Mensagem de vitória, escondida por padrão -->
+        <div id="mensagemVitoria" class="mensagem-vitoria escondido">
+            <p>🎉 Parabéns, você venceu! 🎉</p>
+            <p id="resumoVitoria"></p>
+        </div>
+
+    </div>
+
+    <!-- Importando o arquivo JavaScript com toda a lógica do jogo -->
+    <script src="script.js"></script>
+</body>
+</html>
